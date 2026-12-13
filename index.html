@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamed Sharaf's student portfolio, projects, courses and achievements." />
+  <title>Mohamed Sharaf | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">MS</span><span>Mohamed Sharaf</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#courses">Courses</a><a href="#github">GitHub</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Student Portfolio</p>
+        <h1>Mohamed<br /><span>Sharaf</span></h1>
+        <p class="subtitle">First-Year Student · Aspiring Cybersecurity Specialist</p>
+        <p class="intro">I'm a first-year student at the Faculty of Computer and Information Technology, Innovation University. I'm interested in cybersecurity and building my programming skills through practical projects.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my projects <span>↗</span></a><a class="button secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <aside class="hero-card" aria-label="Portfolio summary">
+        <div class="card-top"><span class="tiny-label">CURRENT FOCUS</span><span class="badge">Learning</span></div>
+        <img class="avatar profile-photo" src="assets/mohamed-sharaf.png" alt="Mohamed Sharaf profile photo" />
+        <h2>Building my<br />cybersecurity journey.</h2>
+        <p>Learning · Practicing · Creating</p>
+        <div class="mini-stats"><div><strong>Cybersecurity</strong><small>Focus</small></div><div><strong>C++</strong><small>Language</small></div><div><strong>Year 1</strong><small>Student</small></div></div>
+      </aside>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><div><p class="eyebrow">01 / ABOUT</p><h2>A little about me</h2></div><p class="section-note">Curious by nature.<br />Learning by building.</p></div>
+      <div class="about-panel"><p>I'm Mohamed Sharaf, a first-year student at the Faculty of Computer and Information Technology, Innovation University. I'm interested in cybersecurity, computer systems, and programming. I enjoy learning how technology works and applying my knowledge through hands-on projects.</p><div class="skill-tags"><span>C++</span><span>Problem Solving</span><span>Programming Fundamentals</span><span>Cybersecurity</span><span>Arduino</span><span>Computer Hardware</span></div></div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><div><p class="eyebrow">02 / PROJECTS</p><h2>Things I've worked on</h2></div><p class="section-note">Coursework and personal<br />projects in progress.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured"><div class="project-visual ghost-visual"><span class="visual-label">C++ / CONSOLE APP</span><div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>digital_ghost.exe</span></div><pre><span class="green">&gt;</span> learning from choices...
+<span class="green">&gt;</span> patterns detected
+<span class="green">&gt;</span> prediction ready_</pre></div></div><div class="project-content"><div class="project-meta"><span>01</span><span class="badge">Completed prototype</span></div><h3>Digital Ghost</h3><p>A C++ console project that learns patterns from a user's answers and predicts future choices based on previous responses.</p><div class="skill-tags"><span>C++</span><span>Logic</span><span>Data Patterns</span></div><p class="project-footnote">A decision-pattern learning prototype built as a C++ console application. Source link can be added when its repository is published.</p></div></article>
+        <article class="project-card"><div class="project-visual simple-visual"><span class="visual-label">C++ / STUDY TOOL</span><div class="code-symbol">T<span style="font-size:.55em">T</span></div></div><div class="project-content"><div class="project-meta"><span>02</span><span class="badge muted">GitHub Project</span></div><h3>TermTrainer</h3><p>A C++ flashcard-style learning tool that helps practice terms and definitions, review incorrect answers, track progress, and revisit topics that need more work.</p><div class="skill-tags"><span>C++</span><span>File Handling</span><span>Learning Tool</span></div><p class="project-footnote"><a href="https://github.com/alqahmory15-code/TERMTRAINER" target="_blank" rel="noreferrer">View on GitHub ↗</a></p></div></article>
+        <article class="project-card veinsense-card"><img class="project-photo" src="assets/veinsense-prototype.png" alt="VeinSense Arduino training hand prototype" /><div class="project-content"><div class="project-meta"><span>03</span><span class="badge muted">Team Project</span></div><h3>VeinSense — Arduino Training Hand</h3><p>A training hand prototype designed for nursing students to practice injection-site selection. Three input sites connect to an Arduino and breadboard, each with a green LED for correct feedback. Incorrect selection activates a red LED and buzzer. Attempts and scores are recorded through the Serial Monitor.</p><div class="skill-tags"><span>Arduino C++</span><span>Arduino</span><span>Physical Prototype</span><span>Teamwork</span></div><p class="project-footnote"><strong>Team:</strong> ENG Mohamed Hamdy Mohamed Ahmed (Developer), ENG Yostos Raouf Hosney, ENG Mohamed Sharaf Ismail Ismail, ENG Mohamed Reda Elsayed Mohamed, and ENG Mohamed Salah Elsyd.</p><p class="project-footnote"><a href="https://github.com/alqahmory15-code/VEINSENSE" target="_blank" rel="noreferrer">View project on GitHub ↗</a></p></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-heading"><div><p class="eyebrow">03 / LEARNING</p><h2>Courses & skills</h2></div><p class="section-note">Every new skill is<br />another step forward.</p></div>
+      <div class="course-list"><div class="course-row"><span class="course-icon">01</span><div><h3>Computer Hardware Basics</h3><p>Cisco Networking Academy · Offered by Innovation University.</p></div><span class="course-state">Completed</span></div><div class="course-row"><span class="course-icon">02</span><div><h3>Cybersecurity Workshop</h3><p>Certificate of attendance for active participation in a cybersecurity workshop.</p></div><span class="course-state">Attended</span></div><div class="course-row"><span class="course-icon">03</span><div><h3>Programming Fundamentals</h3><p>Learning core programming concepts and C++.</p></div><span class="course-state">In progress</span></div></div>
+      <div class="certificate-gallery"><figure><img src="assets/certificate-computer-hardware.webp" alt="Computer Hardware Basics certificate"/><figcaption>Computer Hardware Basics — Cisco Networking Academy</figcaption></figure><figure><img src="assets/certificate-cybersecurity-workshop.webp" alt="Cybersecurity Workshop certificate of attendance"/><figcaption>Cybersecurity Workshop — Certificate of Attendance</figcaption></figure></div>
+    </section>
+
+    <section class="section" id="github">
+      <div class="section-heading"><div><p class="eyebrow">04 / GITHUB</p><h2>Code & repositories</h2></div><p class="section-note">Projects and source<br />code.</p></div>
+      <div class="repo-list">
+        <a class="repo-row" href="https://github.com/alqahmory15-code/TERMTRAINER" target="_blank" rel="noreferrer">
+          <span class="repo-mark">C++</span><span class="repo-copy"><strong>TERMTRAINER</strong><small>C++ flashcard trainer · practice terms, review answers and track progress.</small></span><span class="repo-arrow">View repository ↗</span>
+        </a>
+        <a class="repo-row" href="https://github.com/alqahmory15-code/VEINSENSE" target="_blank" rel="noreferrer">
+          <span class="repo-mark">UNO</span><span class="repo-copy"><strong>VEINSENSE</strong><small>Arduino C++ training hand prototype for injection practice.</small></span><span class="repo-arrow">View repository ↗</span>
+        </a>
+      </div>
+      <p class="repo-note">Digital Ghost is presented as a project prototype; a public repository link can be added when available.</p>
+    </section>
+
+    <section class="section" id="activities">
+      <div class="section-heading"><div><p class="eyebrow">05 / ACHIEVEMENTS</p><h2>Activities & milestones</h2></div><p class="section-note">Small steps make<br />real progress.</p></div>
+      <div class="achievement-box"><div class="achievement-icon">✦</div><div><h3>My developer journey</h3><p>First-year student at Innovation University, exploring cybersecurity and building hands-on experience through C++, Arduino, and team projects.</p></div><span class="badge muted">Ongoing</span></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><div><p class="eyebrow">06 / CONTACT</p><h2>Let's connect.</h2></div><p class="section-note">Open to learning,<br />collaboration and ideas.</p></div>
+      <div class="contact-panel"><p>Have a project idea or want to connect? Feel free to reach out.</p><div class="contact-links"><a href="mailto:mohamedsharf707@gmail.com">Email <span>↗</span></a><a href="https://github.com/alqahmory15-code" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/mohamed-sharaf-404810443" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a></div><p class="edit-note">Feel free to connect by email, LinkedIn, or GitHub.</p></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Mohamed Sharaf</span><span>Made with curiosity & code.</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
